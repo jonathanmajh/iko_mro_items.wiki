@@ -47,6 +47,8 @@ Here are some examples of valid tables:
 | 9813209    | PULLEY,TAKE-UP,3-1/2",DWG# K1-29-198-A2-D3           | EA             | 408                 | ERM          |
 | 9813210    | PULLEY,DRUM,6-1/2",DWG# K1-29-198-A2-D2              | EA             | 408                 | ERM          |
 
+> Existing items will be edited
+
 The order of the columns doesn’t matter, and more columns can be added. If you choose to add more columns, do not use any of the above column names. This way, the program will ignore the additional columns.
 
 Here are examples of invalid tables:
