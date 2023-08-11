@@ -11,7 +11,7 @@ This app is built using electron, which essentially allows you to turn a website
 ## Prerequisites
 Refer here for a complete guide: https://www.electronjs.org/docs/latest/tutorial/tutorial-prerequisites
 
-There are several tools you will need to install before you can get started. You’ll need to get the local/portable versions of them as we don’t have admin privileges ☹.
+There are several tools you will need to install before you can get started. You’ll need to get the local/portable versions of nodejs/npm and git if you don't have admin persmissions.
 * Code editor
 > VScode is recommended as its extensions will make development a lot faster.
 * Git + Github
