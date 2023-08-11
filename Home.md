@@ -9,8 +9,8 @@ A couple of pointers:
 ## Electron
 This app is built using electron, which essentially allows you to turn a website into a desktop application. This means that the app is built using HTML, CSS, and JS. You should have an intermediate understanding of these languages before starting. 
 ## Prerequisites
-Refer here: https://www.electronjs.org/docs/latest/tutorial/tutorial-prerequisites
-You will need to enable windows developer mode before starting. This requires admin privileges so call IT to get this done (don’t put in a ticket, they’ll take weeks). 
+Refer here for a complete guide: https://www.electronjs.org/docs/latest/tutorial/tutorial-prerequisites
+
 There are several tools you will need to install before you can get started. You’ll need to get the local/portable versions of them as we don’t have admin privileges ☹.
 * Code editor
 > VScode is recommended as its extensions will make development a lot faster.
