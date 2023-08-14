@@ -43,8 +43,6 @@ In most cases, a 90-100% match means that the item you’re searching for, and t
 
 In the example above, a search for “12B19 sprocket” yielded a result with a 100% match with item# 9070997.  
 
-In cases where the related item is exactly what you are looking for, you can add it to your storeroom yourself, without waiting for the Maximo Item team. Please refer to the “Adding to Inventory” section of this document for instructions on how to do this. 
-
 In some cases, an item you’re searching for will be standardized, but it won’t show up in the first few results for a couple of reasons.
 
 ### Reason 1: Long Catalogue Number 
