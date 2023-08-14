@@ -15,6 +15,46 @@ The tool comes with two built-in themes: dark and light mode. To toggle between 
 
 
 # Searching for Items
+To search for an item, enter keywords into the “Item Description” field and click 
+![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/480209e3-d27e-4f45-ad9e-77adc1c7a7ee)
+(Search) or hit the “enter” button on your keyboard. A good search phrase describes the part thoroughly, and should include the catalogue/model number if available. The more keywords, the more likely you are to find the item you are looking for. Keywords can be separated by dashes, spaces, or commas. 
+
+In some cases, the catalogue number will not be a part of the item’s Maximo description, but it will be a part of the “Reorder Details” field along with vendor number and manufacturer. In other cases you may want to search for items from a specific manufacturer/vendor (e.g. BDI). To search these extra fields, click the 
+![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/d55bcf4d-c9a6-4b81-8806-e094bc347830)
+ (Extended Search) button. This is most useful when searching for generic items such as pipe fittings or bushings. 
+
+![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/0cc19a0e-d771-46f9-b939-8aae3fec4fa3)
+
+After the search is completed, items will be displayed under the “Related Items” dropdown. Items will be organized in order of closest matches. On the left-most side, the percent match of your search to the item is displayed. Note: the more keywords entered, the longer the app will take to search. 
+
+In most cases, a 90-100% match means that the item you’re searching for, and the item displayed are the same, given that your **keywords include a model number, catalogue number, or universal code for the item** (e.g. 12B19 sprocket).
+
+![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/596aee53-0b24-4a73-9031-e82a63f4a0da)
+
+![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/ea012250-f483-4061-8177-fc7c34fe3fc3)
+
+In the example above, a search for “12B19 sprocket” yielded a result with a 100% match with item# 9070997.  
+
+In cases where the related item is exactly what you are looking for, you can add it to your storeroom yourself, without waiting for the Maximo Item team. Please refer to the “Adding to Inventory” section of this document for instructions on how to do this. 
+
+In some cases, an item you’re searching for will be standardized, but it won’t show up in the first few results for a couple of reasons.
+
+### Reason 1: Long Catalogue Number 
+
+In many cases, the item description will have the catalogue number separated by dashes. As a result, if you were to enter the catalogue number without spaces, the program will not detect a match. 
+
+To fix this issue, split up the catalogue number every 4-5 characters with a dash (-), and search for the item.
+
+### Reason 2: Different key words 
+
+Sometimes we use a different name for the same part. An example of this is gearboxes, which are in Maximo as “SPEED RDCR”, short for speed reducer. Another example of this, is a sheave, which is standardized as “PULLEY” instead. We also sometimes use abbreviations for common phrases. For example “CARBON STEEL”, is shortened to “CS”. 
+
+The program does attempt to replace abbreviations it is aware of, but doesn’t cover all cases. 
+
+Use this excel sheet to reference all abbreviations and standards: 
+
+[Abbreviations Document](https://onedrive.live.com/edit.aspx?resid=773E0D54D27CBEAB!334343&ithint=file%2cxlsx&authkey=!ANF915UITiXzxEc)
+
 # Uploading Items
 ## Single Upload
 If you want to upload one item at a time, fill in all the fields under “Item Information”, except for “Item Number” (filling in this field is not necessary, as the app automatically detects the latest number).
@@ -112,5 +152,10 @@ On the right-most column of the table, you will see 1 of 5 icons for each item p
  the item is in the process of being uploaded.
 
 Once the upload is finished, a link will be generated in the textbox just above the upload button. Clicking this link will take you to the Maximo website, where all the items that were uploaded can be viewed in a list format.
+
+# Uploading Images
+Image upload is located under the "Image Upload" dropdown. This feature allows you to attach images to items in maximo (at the "item master" level).
+
+To upload
 
 
