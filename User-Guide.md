@@ -182,6 +182,10 @@ After upload has finished you will see one of three symbols:
 |     ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/4201eb2b-5634-497c-b76d-68d420900c93)     | Image was uploaded successfully|
 |![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/7e4aa6dd-9e36-4e9d-92f1-2a9de0ef54d3)| Image pending upload|
 
+# Logs
+
+If any error occurs, a detailed description will be available in the "Logs" dropdown.
+![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/b1b32b4d-0f23-41e9-b6da-2b3a152dfb6b)
 
 
 
