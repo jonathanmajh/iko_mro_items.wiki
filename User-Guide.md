@@ -27,9 +27,9 @@ To search for an item, enter keywords into the “Item Description” field and 
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/480209e3-d27e-4f45-ad9e-77adc1c7a7ee)
 (Search) or hit the “enter” button on your keyboard. A good search phrase describes the part thoroughly, and should include the catalogue/model number if available. The more keywords, the more likely you are to find the item you are looking for. Keywords can be separated by dashes, spaces, or commas. 
 
-In some cases, the catalogue number will not be a part of the item’s Maximo description, but it will be a part of the “Reorder Details” field along with vendor number and manufacturer. In other cases you may want to search for items from a specific manufacturer/vendor (e.g. BDI). To search these extra fields, click the 
+In some cases, the catalogue number will not be a part of the item’s Maximo description, but it will be a part of the “Reorder Details” field along with vendor number and manufacturer. In other cases you may want to search for items from a specific manufacturer/vendor (e.g. BDI). Or you may want to search the "long description" field in maximo. To search these extra fields, click the 
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/d55bcf4d-c9a6-4b81-8806-e094bc347830)
- (Extended Search) button. This is most useful when searching for generic items such as pipe fittings or bushings. 
+ (Extended Search) button. This is most useful when searching for generic items such as pipe fittings or bushings, or plant-specific parts which often have more details hidden in the long description. 
 
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/0cc19a0e-d771-46f9-b939-8aae3fec4fa3)
 
