@@ -154,8 +154,26 @@ On the right-most column of the table, you will see 1 of 5 icons for each item p
 Once the upload is finished, a link will be generated in the textbox just above the upload button. Clicking this link will take you to the Maximo website, where all the items that were uploaded can be viewed in a list format.
 
 # Uploading Images
-Image upload is located under the "Image Upload" dropdown. This feature allows you to attach images to items in maximo (at the "item master" level).
+Image upload is located under the "Image Upload" dropdown. This feature allows you to attach images to items in Maximo (at the "item master" level).
 
-To upload
+![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/473ac108-e9f7-421f-9746-e83d318befb8)
+
+To upload images, you can click “Choose Files” or simply drag and drop images into the file picker (if you have multiple images, you will need to select them all and drop them in).
+
+The images must be in _**PNG or JPEG/JPG format**_. In addition, the file name must be the 7-digit maximo number you want to attach the image to. For example, if I want to upload an image to item# 9008899, my image file must be named 9008899.jpg or 9008899.png. If these conditions are not met, the image will fail to upload.
+
+Clicking upload will upload all the images. If an image already exists for the item you are uploading to it will fail to upload. 
+Check the “Logs” accordion to find out why an image failed to upload in case it happens.
+
+After upload has finished you will see one of three symbols:
+
+| Image    | Meaning    |
+| -------- | ---------- |
+| ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/761c61b8-d06d-4314-836e-584b11e96cd1)| Item type or name is invalid, check logs dropdown|
+|![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/82ea2466-673c-41ba-8f12-9ce36a9262dd)| An image already exists for the specified item number. Please upload image through Maximo.|
+|     ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/4201eb2b-5634-497c-b76d-68d420900c93)     | Image was uploaded successfully|
+|![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/7e4aa6dd-9e36-4e9d-92f1-2a9de0ef54d3)| Image pending upload|
+
+
 
 
