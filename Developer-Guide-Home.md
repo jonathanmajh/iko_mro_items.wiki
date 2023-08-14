@@ -4,6 +4,7 @@ This guide will try to teach you about how the tool’s code works. It is a shi-
 A couple of pointers: 
 * At the time of writing this handover document, it isn’t clear what every function does as there aren’t comments for everything. 
 * As you work on the tool, always make sure that what you’ve written will make sense to other developers. This means writing docstrings/comments, and naming things properly.
+* If you think some information is important to future programmers, record it in this document. This way we can constantly improve documentation.
 
 # Setup
 ## Electron
