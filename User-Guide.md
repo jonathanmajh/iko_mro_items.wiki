@@ -1,4 +1,5 @@
 # First Start
+### Get API key
 This tool uses api-keys from Maximo to login, please contact Corporate Reliability to get your api-key. 
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/12372e1e-1c34-4e1d-87a0-a03ab6067bb4)
 
@@ -7,6 +8,13 @@ Once you’ve received your api-key please enter it and click Login. The program
 The api-key is used to retrieve the latest item changes from Maximo automatically, you may choose to click Continue if you currently do not have network / Maximo access, but the Item information will be outdated. 
 
 ****Warning:**** Your api-key has the same permissions as your user account, please do not share your key with anyone else, since the changes they make will be under your name.
+
+### Activate Power User
+Since you will be uploading items, you will need to _**activate power user mode.**_ To do so, click 5 times to the left of the dark mode toggle, until you see the "Request Item" button turn into "Upload Item". You are now a power user!.
+
+![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/e403292b-8408-4041-9e57-af04e30cf880)
+
+> Click in the black square above
 
 # Dark Mode
 The tool comes with two built-in themes: dark and light mode. To toggle between them, click the toggle switch in the upper-right-hand corner. 
