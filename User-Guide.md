@@ -78,16 +78,22 @@ Confirm all the details are correct and click upload item. If you wish to add mo
 #### Special Characters
 At times, if the description has been copied from an excel sheet and pasted into the “Item Description” field, or if the description has special characters (e.g. &, “, %, ^, etc.) the item will fail to upload. In this case, try retyping the special characters, or please upload manually through Maximo. 
 ## Batch Upload
-This feature is present under the “Batch Upload” drop-down.
+This feature is present under the “Batch Upload” drop-down. Batch Upload can be used to both upload an item normally, as well do an inventory upload where an item can be added to a storeroom's inventory as well as be assigned a vendor and catalog number.
 ### Formatting
 In order to use the batch item upload feature, you will need to copy and paste from an excel sheet. There are several restrictions on the format of the excel sheet.
-First and foremost, there are 5 required columns that must be present when you paste. Here is an example of a valid table format:
+First and foremost, there are 5 required columns that must be present when you paste if you are trying to just upload normally. Here is an example of a valid table format:
 
 | Maximo | Description | Issue Unit | Commodity Group | GL Class |
 | ------ | ----------- | ---------- | --------------- | -------- |
 |        |             |            |                 |          |
 |        |             |            |                 |          |
 
+However, if you would also like to add an item to a storeroom or add a vendor and catalog number, then there are 9 total columns that should be present:
+
+| Maximo | Description | Issue Unit | Commodity Group | GL Class | Site | Storeroom | Vendor | Catalog number |
+| ------ | ----------- | ---------- | --------------- | -------- | ---- | --------- | -------| -------------- |
+|        |             |            |                 |          |      |           |        |                |
+|        |             |            |                 |          |      |           |        |                |
 The headers must be present when you paste a table, otherwise the app will not upload the items. In addition, the names of the headers should be exactly the same as specified above, any typos will cause the upload to fail. 
 In case you forget the required headers, clicking the “Copy Headers” will copy the headers to the clipboard, and will allow you to paste the headers into any excel document you like.
  
