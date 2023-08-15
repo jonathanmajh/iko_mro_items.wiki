@@ -10,7 +10,7 @@ The api-key is used to retrieve the latest item changes from Maximo automaticall
 ****Warning:**** Your api-key has the same permissions as your user account, please do not share your key with anyone else, since the changes they make will be under your name.
 
 ### Activate Power User
-Since you will be uploading items, you will need to _**activate power user mode.**_ To do so, click 5 times to the left of the dark mode toggle, until you see the "Request Item" button turn into "Upload Item". You are now a power user!.
+Since you will be uploading items, you will need to _**activate power user mode.**_ To do so, click 5 times to the left of the dark mode toggle, until you see the "Request Item" button turn into "Upload Item". You are now a power user! If you click the button once again, the count will reset until pressed 4 more times and you will be turned back into a normal user, making all of the power user features disappear and showing you the "Request Item" button again.
 
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/e403292b-8408-4041-9e57-af04e30cf880)
 
