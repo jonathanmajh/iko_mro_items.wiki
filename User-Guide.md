@@ -199,7 +199,11 @@ On the right-most column of the table, you will see 1 of 5 icons for each item p
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/538385f9-35a0-416e-9206-17fa893b68d0)
  the item is in the process of being uploaded.
 
-Once the upload is finished, a link will be generated in the textbox just above the upload button. Clicking this link will take you to the Maximo website, where all the items that were uploaded can be viewed in a list format.
+Once the upload is finished, the status bar beneath the paste location will change to show how many items were successfully uploaded as well as how many items were successfully added to inventory. In the case that no site or storeroom information was available, the number for items added to inventory would be zero.
+
+![image](https://github.com/jonathanmajh/iko_mro_items/assets/133228359/762bd972-7fa6-459c-b92c-1d5ab4932088)
+
+In addition, a link will be generated in the textbox where the status message is shown. Clicking this link will take you to the Maximo website, where all the items that were uploaded can be viewed in a list format.
 
 # Uploading Images
 Image upload is located under the "Image Upload" dropdown. This feature allows you to attach images to items in Maximo (at the "item master" level).
