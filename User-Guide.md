@@ -94,6 +94,9 @@ However, if you would also like to add an item to a storeroom or add a vendor an
 | ------ | ----------- | ---------- | --------------- | -------- | ---- | --------- | -------| -------------- |
 |        |             |            |                 |          |      |           |        |                |
 |        |             |            |                 |          |      |           |        |                |
+
+From the additional 4 inventory upload fields, only "Site" and "Storeroom" are required fields. If the site or storeroom columns are missing while the vendor or catalog number columns are present, the tool will give you an error and not let you upload. However, if both site and storeroom are present, then vendor or catalog number are not necessary to continue with the upload. Please also note that the catalog number cannot be assigned without a vendor.
+
 The headers must be present when you paste a table, otherwise the app will not upload the items. In addition, the names of the headers should be exactly the same as specified above, any typos will cause the upload to fail. 
 In case you forget the required headers, clicking the “Copy Headers” will copy the headers to the clipboard, and will allow you to paste the headers into any excel document you like.
  
@@ -106,6 +109,18 @@ Here are some examples of valid tables:
 | ---------- | ---------------------------------------- | -------------- | ------------------- | ------------ |
 |            | ROLL KIT,DRIVE,0.045",079596,MILLER      | EA             | 500                 | ERM          |
 |            | ROLL,DRIVE,V-KNURLED,1/16",132955,MILLER | EA             | 500                 | ERM          |
+
+
+| Maximo | Description                             | Issue Unit | Commodity Group | GL Class | Site | Storeroom | Vendor  | Catalog number |
+| ------ | --------------------------------------- | ---------- | --------------- | -------- | ---- | --------- | --------| -------------- |
+|        | BRG,PB,2 BOLT,1-15/16",NP-31,SEALMASTER | EA         |  408            | ERM      | GC   | GCL       | V520097 | MOR-443        |
+|        |                                         |            |                 |          |      |           |         |                |
+
+
+| Maximo | Description                             | Issue Unit | Commodity Group | GL Class | Site | Storeroom |
+| ------ | --------------------------------------- | ---------- | --------------- | -------- | ---- | --------- |
+|        | GEAR,SPUR,14-1/2deg PRSR,S2020,MARTIN   | EA         |  408            | ERM      | AA   | AAG       |
+|        |                                         |            |                 |          |      |           |
 
 > New Maximo #s will be generated for all the items.
 
@@ -127,6 +142,7 @@ Here are examples of invalid tables:
 |            | ROLL KIT,DRIVE,0.045",079596,MILLER |                |                     | ERM          |
 |            | TAP,PIPE THREAD,2”NPT               | EA             | 403                 | ERM          |
 
+
 > Here, the issue unit and commodity groups are empty for the first item, meaning this item will not upload. However, the second item will upload since the columns are filled completely.
 
 | **Maximo** | **Description**                     | **Issue Unit** | **Commodity Group** |
@@ -134,6 +150,24 @@ Here are examples of invalid tables:
 |            | ROLL KIT,DRIVE,0.045",079596,MILLER | EA             | 500                 |
 
 > This table is missing the GL Class column.
+
+| Maximo | Description                             | Issue Unit | Commodity Group | GL Class | Storeroom | Vendor  | Catalog number |
+| ------ | --------------------------------------- | ---------- | --------------- | -------- | --------- | --------| -------------- |
+|        | GEAR,SPUR,14-1/2deg PRSR,S2020,MARTIN   | EA         |  408            | ERM      | AAG       | V520097 | MOR-543        |
+|        |                                         |            |                 |          |           |         |                |
+
+> This table is missing the Site column.
+
+| Maximo | Description                             | Issue Unit | Commodity Group | GL Class | Site | Storeroom | Vendor  | Catalog number |
+| ------ | --------------------------------------- | ---------- | --------------- | -------- | ---- | --------- | --------| -------------- |
+|        | BRG,PB,2 BOLT,1-15/16",NP-31,SEALMASTER | EA         |  408            | ERM      | ZX   | GCL       | V520097 | MOR-443        |
+|        |                                         |            |                 |          |      |           |         |                |
+
+> This table has an invalid Site (ZX doesn't exist as a SiteID) and thus the item will be created but inventory upload will fail so no storeroom, vendor or catalog number will be added.
+
+In the case of an invalid entry into any of the three fields "Site", "Storeroom" or "Vendor" (invalid means the site, storeroom or vendor is not listed as valid in Maximo), the invalid cell will be highlighted red and only the "inventory upload" for that item will fail.
+
+![image](https://github.com/jonathanmajh/iko_mro_items/assets/133228359/3a6e25f6-64b9-4f8e-9bb5-36ced1b455be)
 
 If the “Maximo” column is filled in for an item, the program will update the existing item number with the specified info. If it is empty, the program will generate a new item number. The new item number will be displayed after the upload has been completed.
 If the item’s description has “dwg” (lowercase or uppercase) in it, the program will assume that this is an IKO custom part, and it will use a 98-series number.
@@ -155,7 +189,9 @@ On the right-most column of the table, you will see 1 of 5 icons for each item p
    the item has failed to upload. Usually occurs when there are weird symbols in the item description, or if one of the fields is invalid (e.g. you specified a commodity group which doesn’t exist).
 
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/18933f92-606e-4e11-827b-017eda722309)
-  the item upload was successful.
+  the item upload was successful. This doesn't necessarily mean that inventory upload was successful. To check if inventory upload was also successful scroll down and look under the "Logs":
+
+![image](https://github.com/jonathanmajh/iko_mro_items/assets/133228359/b548dde1-43b2-4194-aa61-f1f35b84c749)
 
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/c7b82d1e-845d-404d-b5b9-50017ab642de)
   the item contains invalid information. Occurs when one of the required columns is empty.
