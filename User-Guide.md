@@ -249,6 +249,12 @@ Once the upload is finished, the status bar beneath the paste location will chan
 
 In addition, a link will be generated in the textbox where the status message is shown. Clicking this link will take you to the Maximo website, where all the items that were uploaded can be viewed in a list format.
 
+Clicking the "Copy Item Numbers" button will copy all the item numbers and allow you to paste them back into excel.
+
+#### Video Example: Uploading items to item master (not storeroom/inventory)
+
+https://github.com/jonathanmajh/iko_mro_items/assets/57974336/723806f8-d01f-422b-a52e-d8610c8d848b
+
 # Uploading Images
 Image upload is located under the "Image Upload" dropdown. This feature allows you to attach images to items in Maximo (at the "item master" level).
 
@@ -269,6 +275,10 @@ After upload has finished you will see one of three symbols:
 |![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/82ea2466-673c-41ba-8f12-9ce36a9262dd)| An image already exists for the specified item number. Please upload image through Maximo.|
 |     ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/4201eb2b-5634-497c-b76d-68d420900c93)     | Image was uploaded successfully|
 |![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/7e4aa6dd-9e36-4e9d-92f1-2a9de0ef54d3)| Image pending upload|
+
+#### Video Example:
+
+https://github.com/jonathanmajh/iko_mro_items/assets/57974336/c1833903-4fa5-45d6-971d-416c8756bc04
 
 # Logs
 
