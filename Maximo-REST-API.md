@@ -200,7 +200,7 @@ let response = await fetch(`https://test.manage.test.iko.max-it-eam.com/maximo/a
 let content = await response.json();
 
 let itemURL = content["rdfs:member"][0]["rdf:resource"]; //itemURL = "http://localhost/maximo/api/os/iko_itemmaster/_OTAwMDA1NS9JVEVNU0VUMQ--"
-let itemId = itemURL.slice(38); //item id is last 38 characters of item URL
+let itemId = itemURL.slice(25); //item id is last 25 characters of item URL
 ```
 
 Response (value of `content` variable):
