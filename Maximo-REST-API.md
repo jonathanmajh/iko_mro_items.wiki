@@ -134,15 +134,15 @@ Since maximo is a database, the request body will be formatted like a table, wit
 
 A notable exception to this is when you are uploading an image, in which case the request body is simply the image file.
 
-### Request Body
-Every time you send an http request, maximo will return a response in the JSON format, and an status code. The status code tells you about the status of your http request. Read up on it [here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status). Try sending a GET request or look at the examples below to see what a response usually looks like.
-
 #### Where can I find how to format the request body?
-Navigate to the object you want to make an http request on, and click application export. Then select an object structure (depends on which object you are trying to make a request to) and select file type in "export configuration" (XML or FLAT, json is not used), then click ok. Usually this can only be done on the test environment. The resulting file is the same format that your POST request should be in.
+Navigate to the object (on the company Maximo website) you want to make an http request on, and click application export. Then select an object structure (depends on which object you are trying to make a request to) and select file type in "export configuration" (XML or FLAT, json is not used), then click ok. Usually this can only be done on the test environment (to access the test environment ask the Maximo admin (Jonathan Ma at the time of writing this) for a test server account and api key). The resulting file is the same format that your POST request should be in.
 
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/6a8f8df9-706a-482e-b55e-dbe277d044c7)
 
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/e87d1559-d560-4ba0-8471-9900a74def31)
+
+### Request Response
+Every time you send an http request, Maximo will return a "response" in the JSON format, and an status code. The status code tells you about the status of your http request. Read up on it [here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status). Try sending a GET request or look at the examples below to see what a response usually looks like.
 
 ## OK, but how do I use the API in my code?
 Use the javascript `fetch()` function. To learn how to use it, look at an example in the code or read [here](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch).
