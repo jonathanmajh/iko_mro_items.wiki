@@ -21,6 +21,10 @@ The tool comes with two built-in themes: dark and light mode. To toggle between 
 
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/82e2183b-bc0e-4e8c-8c55-fb9edced5e7e)
 
+# Viewing Existing Items
+To load the information of an existing item, enter the item number into the "item number" textbox and click "Load".
+
+![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/c58daaa8-4484-4a66-8037-48e211ed0ebf)
 
 # Searching for Items
 To search for an item, enter keywords into the “Item Description” field and click 
