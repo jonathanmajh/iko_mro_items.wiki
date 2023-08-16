@@ -86,18 +86,32 @@ First and foremost, there are 5 required columns that must be present when you p
 | Maximo | Description | Issue Unit | Commodity Group | GL Class |
 | ------ | ----------- | ---------- | --------------- | -------- |
 |        |             |            |                 |          |
-|        |             |            |                 |          |
 
-However, if you would also like to add an item to a storeroom or add a vendor and catalog number, then there are 9 total columns that should be present:
+> Fill in the second row with the correct info
+
+However, the _**column headers are NOT mandatory**_. If you choose not to include column headers, then the pasted table cannot have more than 5 columns and all columns must be in the same order as the table above. Here is an example:
+
+<table>
+    <tr>
+        <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+        <td>BLADE,BANDSAW,1/2&quot;x0.020&quot;,35-3/8&quot;,12/14TPI,48-39-0616,MILWAUKEE</td>
+        <td>EA</td>
+        <td>403</td>
+        <td>PLS</td>
+    </tr>
+</table>
+
+> The first column must be pasted, even if it is left blank.
+
+If you would also like to add an item to a storeroom or add a vendor and catalog number, then there are 9 total columns that should be present:
 
 | Maximo | Description | Issue Unit | Commodity Group | GL Class | Site | Storeroom | Vendor | Catalog number |
 | ------ | ----------- | ---------- | --------------- | -------- | ---- | --------- | -------| -------------- |
 |        |             |            |                 |          |      |           |        |                |
-|        |             |            |                 |          |      |           |        |                |
 
 From the additional 4 inventory upload fields, only "Site" and "Storeroom" are required fields. If the site or storeroom columns are missing while the vendor or catalog number columns are present, the tool will give you an error and not let you upload. However, if both site and storeroom are present, then vendor or catalog number are not necessary to continue with the upload. Please also note that the catalog number cannot be assigned without a vendor.
 
-The headers must be present when you paste a table, otherwise the app will not upload the items. In addition, the names of the headers should be exactly the same as specified above, any typos will cause the upload to fail. 
+If your pasted table has column headers, the names of the headers should be exactly the same as specified above, any typos will cause the upload to fail. 
 In case you forget the required headers, clicking the “Copy Headers” will copy the headers to the clipboard, and will allow you to paste the headers into any excel document you like.
  
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/2b9fe9d0-4475-4ba3-b67d-d1ea2ae69bc3)
@@ -110,6 +124,36 @@ Here are some examples of valid tables:
 |            | ROLL KIT,DRIVE,0.045",079596,MILLER      | EA             | 500                 | ERM          |
 |            | ROLL,DRIVE,V-KNURLED,1/16",132955,MILLER | EA             | 500                 | ERM          |
 
+<table>
+    <tr>
+        <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+        <td>SWITCH,PRSR,DIFFERENTIAL,0.009-0.075PSI,P32AF-2C,JOHN-CONT</td>
+        <td>EA</td>
+        <td>401</td>
+        <td>ERM</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>TRANSFORMER,40VA,120/208/240V,FOOT,PF42440,PACKARD</td>
+        <td>EA</td>
+        <td>401</td>
+        <td>ERM</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>VALVE,GAS,1&quot; NPT,L-PRSR,V4943A1011/U,HONEYWELL</td>
+        <td>EA</td>
+        <td>409</td>
+        <td>ERM</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>RELAY,TIMER,DELAY-ON-MAKE,438UX,ARTI-CONT</td>
+        <td>EA</td>
+        <td>401</td>
+        <td>ERM</td>
+    </tr>
+</table>
 
 | Maximo | Description                             | Issue Unit | Commodity Group | GL Class | Site | Storeroom | Vendor  | Catalog number |
 | ------ | --------------------------------------- | ---------- | --------------- | -------- | ---- | --------- | --------| -------------- |
