@@ -33,9 +33,9 @@ DELETE |  Tells the server you are deleting information. This is very rarely us
 
 2. **URL**
 
-The URL tells Maximo which part of the database your request is about.
+The URL tells Maximo which part of the database your request is about. Make sure the URL is [encoded](https://www.w3schools.com/tags/ref_urlencode.ASP) before sending.
 
-When making a request to maximo, the first part of the url always starts with: 
+When making a request to Maximo, the first part of the url always starts with: 
 
 `https://prod.manage.prod.iko.max-it-eam.com/maximo/api/os/` -- production server. (never test on this server, unless your code is fully complete)
 
@@ -337,4 +337,39 @@ STATUS: 200
 }
 ```
 
+#### Uploading an image:
+Note: replace {itemId} with the actual item id (e.g. `{itemId}` becomes `_OTAwMDA1MS9JVEVNU0VUMQ--`).
+```javascript
+let response = await fetch(`https://test.manage.test.iko.max-it-eam.com/maximo/api/os/iko_item/{itemId}?action=system:addimage`, {
+    method: "POST",
+    headers: {
+        "x-method-override":"PATCH",
+        "Slug":`itemnum.jpg`,
+        "Content-type":"image/jpeg",
+        "custom-encoding":"base",
+        "apikey": yourApiKey,
+    },
+    body: image
+});
+```
 
+Response:
+Status: 204
+_No Response Body_
+
+Actions related to images will usually not return a response body, and the response code will usually always be 200-series, even if your request was invalid. The only way to confirm the request worked is to go to the maximo website.
+
+#### Deleting an image:
+```javascript
+let response = await fetch(`https://test.manage.test.iko.max-it-eam.com/maximo/api/os/iko_item/{itemId}?action=system:deleteimage`, {
+    method: "POST",
+    headers: {
+        "x-method-override":"PATCH",
+        "apikey": yourApiKey,
+    },
+    body: image
+});
+```
+Response:
+Status: 204
+_No Response Body_
