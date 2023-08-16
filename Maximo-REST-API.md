@@ -8,6 +8,7 @@
 * [Maximo JSON API Reference.pdf](https://github.com/jonathanmajh/iko_mro_items/files/12347088/Maximo.JSON.API.Reference.pdf)
 * [Maximo JSON API Overview.pdf](https://github.com/jonathanmajh/iko_mro_items/files/12347089/Maximo.JSON.API.Overview.pdf)
 * [Maximo_REST_API_Guide.pdf](https://github.com/jonathanmajh/iko_mro_items/files/12347090/Maximo_REST_API_Guide.pdf)
+    - _This is the best resource for learning about the REST API_
 * [Maximo JSON API - Compare.pdf](https://github.com/jonathanmajh/iko_mro_items/files/12347091/Maximo.JSON.API.-.Compare.pdf)
 * [Maximo JSON API_Query.pdf](https://github.com/jonathanmajh/iko_mro_items/files/12347092/Maximo.JSON.API_Query.pdf)
 
