@@ -8,7 +8,13 @@ A couple of pointers:
 
 # Setup
 ## Electron
-This app is built using electron, which essentially allows you to turn a website into a desktop application. This means that the app is built using HTML, CSS, and JS. You should have an intermediate understanding of these languages before starting. 
+This app is built using electron, which essentially allows you to turn a website into a desktop application. This means that the app is built using HTML, CSS, and JS. You should have an intermediate understanding of these languages before starting.
+
+Here are some JavaScript concepts you should be familiar with, as you'll be seeing them often in the code:
+- Asyncronous functions and Promises (async, await, .then, etc.)
+- Event handling
+- Object Oriented Programming
+ 
 ## Prerequisites
 Refer here for a complete guide: https://www.electronjs.org/docs/latest/tutorial/tutorial-prerequisites
 
