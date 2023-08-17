@@ -93,7 +93,7 @@ First and foremost, there are 5 required columns that must be present when you p
 
 > Fill in the second row with the correct info
 
-However, the _**column headers are NOT mandatory**_. If you choose not to include column headers, then the pasted table cannot have more than 5 columns and all columns must be in the same order as the table above. Here is an example:
+However, the _**column headers are NOT mandatory**_. If you choose not to include column headers, then the pasted table cannot have more than 5 columns and all columns must be in the same order as the table above. You can also not do inventory upload if you don't include column headers. Here is an example:
 
 <table>
     <tr>
@@ -213,7 +213,7 @@ Here are examples of invalid tables:
 
 > This table has an invalid Site (ZX doesn't exist as a SiteID) and thus the item will be created but inventory upload will fail so no storeroom, vendor or catalog number will be added.
 
-In the case of an invalid entry into any of the three fields "Site", "Storeroom" or "Vendor" (invalid means the site, storeroom or vendor is not listed as valid in Maximo), the invalid cell will be highlighted red and only the "inventory upload" for that item will fail.
+In the case of an invalid entry into any of the three fields "Site", "Storeroom" or "Vendor" (invalid means the site, storeroom or vendor is not listed as valid in Maximo), the invalid cell will be highlighted red and only the "inventory upload" for that item will fail. If there is more than one invalid field, it will only highlight one cell at a time so you will keep getting errors every time you press the upload button until they are all fixed.
 
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/133228359/3a6e25f6-64b9-4f8e-9bb5-36ced1b455be)
 
@@ -257,6 +257,14 @@ Once the upload is finished, the status bar beneath the paste location will chan
 In addition, a link will be generated in the textbox where the status message is shown. Clicking this link will take you to the Maximo website, where all the items that were uploaded can be viewed in a list format.
 
 Clicking the "Copy Item Numbers" button will copy all the item numbers and allow you to paste them back into excel.
+
+Batch upload failure cases: 
+note: None of the inventory failures will apply if you don't have any of the inventory upload columns added in when you paste. If you only want to upload normally and not add to storeroom, then only include the original 5 columns.
+1. Invalid core fields (Issue unit, Commodity Group, GL class) - this will lead to no upload of any sort taking place.
+2. Invalid inventory fields (Site, Storeroom, Vendor) - this will lead to no inventory upload happening and the invalid field will be highlighted red.
+3. Missing columns for any core field (Maximo/Item number, Description, Issue unit, Commodity Group, GL class) - this will lead to an error asking you to add in the remaining columns.
+4. Empty cells for any field where the column is included will lead to no upload of any kind taking place.
+5. Attempting inventory upload to an item that already has inventory data such as a storeroom or cost assigned - this will lead to inventory upload failing.
 
 #### Video Example: Uploading items to item master (not storeroom/inventory)
 
