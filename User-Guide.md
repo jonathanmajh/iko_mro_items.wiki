@@ -237,15 +237,18 @@ On the right-most column of the table, you will see 1 of 5 icons for each item p
    the item has failed to upload. Usually occurs when there are weird symbols in the item description, or if one of the fields is invalid (e.g. you specified a commodity group which doesn’t exist).
 
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/18933f92-606e-4e11-827b-017eda722309)
-  the item upload was successful. This doesn't necessarily mean that inventory upload was successful. To check if inventory upload was also successful scroll down and look under the "Logs":
+  the item upload was successful (to both item master and inventory). 
 
-![image](https://github.com/jonathanmajh/iko_mro_items/assets/133228359/b548dde1-43b2-4194-aa61-f1f35b84c749)
+![image](https://github.com/jonathanmajh/iko_mro_items/assets/133228359/2e3021c9-ee8a-47d7-ba21-03cb6e7789d4) the item was uploaded successfully but failed to be added to inventory (storeroom/vendor)
 
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/c7b82d1e-845d-404d-b5b9-50017ab642de)
   the item contains invalid information. Occurs when one of the required columns is empty.
 
 ![image](https://github.com/jonathanmajh/iko_mro_items/assets/57974336/538385f9-35a0-416e-9206-17fa893b68d0)
  the item is in the process of being uploaded.
+
+To double check if any upload was successful scroll down and look under the "Logs":
+![image](https://github.com/jonathanmajh/iko_mro_items/assets/133228359/b548dde1-43b2-4194-aa61-f1f35b84c749)
 
 Once the upload is finished, the status bar beneath the paste location will change to show how many items were successfully uploaded as well as how many items were successfully added to inventory. In the case that no site or storeroom information was available, the number for items added to inventory would be zero.
 
