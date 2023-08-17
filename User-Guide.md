@@ -259,7 +259,7 @@ In addition, a link will be generated in the textbox where the status message is
 Clicking the "Copy Item Numbers" button will copy all the item numbers and allow you to paste them back into excel.
 
 Batch upload failure cases: 
-note: None of the inventory failures will apply if you don't have any of the inventory upload columns added in when you paste. If you only want to upload normally and not add to storeroom, then only include the original 5 columns.
+note- None of the inventory failures will apply if you don't have any of the inventory upload columns added in when you paste. If you only want to upload normally and not add to storeroom, then only include the original 5 columns.
 1. Invalid core fields (Issue unit, Commodity Group, GL class) - this will lead to no upload of any sort taking place.
 2. Invalid inventory fields (Site, Storeroom, Vendor) - this will lead to no inventory upload happening and the invalid field will be highlighted red.
 3. Missing columns for any core field (Maximo/Item number, Description, Issue unit, Commodity Group, GL class) - this will lead to an error asking you to add in the remaining columns.
