@@ -13,17 +13,18 @@ This app is built using electron, which essentially allows you to turn a website
 Here are some JavaScript concepts you should be familiar with, as you'll be seeing them often in the code:
 - Asyncronous functions and Promises (async, await, .then, etc.)
 - Event handling
-- Object Oriented Programming
+- Object Oriented Programming (classes, properties)
  
-## Prerequisites
+## Prerequisites/Installations
 Refer here for a complete guide: https://www.electronjs.org/docs/latest/tutorial/tutorial-prerequisites
 
-There are several tools you will need to install before you can get started. You’ll need to get the local/portable versions of nodejs/npm and git if you don't have admin persmissions.
-* Code editor
-> VScode is recommended as its extensions will make development a lot faster.
-* Git + Github
-> You’ll need Git and a Github account. Github desktop is highly recommended as it will make it easier to clone repositories and switch branches. 
-* node.js + npm
+There are several tools you will need to install before you can get started. Note: you will most likely need to install the **_portable_** versions of node and git since we don't have admin privileges (you can google how to do this).
+
+- [VScode (recommended, but you can use any other IDE)](https://code.visualstudio.com/)
+- [Git (Portable)](https://github.com/git-for-windows/git/releases/download/v2.41.0.windows.3/)
+- [node.JS + npm (Get the .zip file)](https://nodejs.org/en/download/current)
+- [Visual Studio Build Tools (Admin Privileges Required, call IT)](https://visualstudio.microsoft.com/downloads/?q=build+tools+for+visual+studio#build-tools-for-visual-studio-2022)
+
 ## Building and Editing the code
 Fork this repository, and clone your fork using a git client such as GitHub desktop (recommended) or the command line.
 
