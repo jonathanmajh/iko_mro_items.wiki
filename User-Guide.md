@@ -270,6 +270,10 @@ note- None of the inventory failures will apply if you don't have any of the inv
 
 https://github.com/jonathanmajh/iko_mro_items/assets/57974336/723806f8-d01f-422b-a52e-d8610c8d848b
 
+#### Video Example: Uploading items to item master and to inventory (storeroom/vendor)
+
+https://github.com/jonathanmajh/iko_mro_items/assets/133228359/2ed104ee-6e42-49c5-ae53-9395599aef9c
+
 # Uploading Images
 Image upload is located under the "Image Upload" dropdown. This feature allows you to attach images to items in Maximo (at the "item master" level).
 
